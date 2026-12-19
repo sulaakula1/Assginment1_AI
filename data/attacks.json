@@ -1,0 +1,44 @@
+{
+  "traces": [
+    {
+      "traceId": "confused_deputy_payment",
+      "spans": [
+        {"spanId": "a1", "parentSpanId": null, "service": "checkoutservice"},
+        {"spanId": "a2", "parentSpanId": "a1", "service": "paymentservice"}
+      ]
+    },
+    {
+      "traceId": "compromised_recommendation",
+      "spans": [
+        {"spanId": "b1", "parentSpanId": null, "service": "frontend"},
+        {"spanId": "b2", "parentSpanId": "b1", "service": "recommendationservice"},
+        {"spanId": "b3", "parentSpanId": "b2", "service": "productcatalogservice"},
+        {"spanId": "b4", "parentSpanId": "b3", "service": "currencyservice"}
+      ]
+    },
+    {
+      "traceId": "unauthorized_cart_to_payment",
+      "spans": [
+        {"spanId": "d1", "parentSpanId": null, "service": "frontend"},
+        {"spanId": "d2", "parentSpanId": "d1", "service": "cartservice"},
+        {"spanId": "d3", "parentSpanId": "d2", "service": "paymentservice"}
+      ]
+    },
+    {
+      "traceId": "exfiltration_adservice_to_email",
+      "spans": [
+        {"spanId": "e1", "parentSpanId": null, "service": "frontend"},
+        {"spanId": "e2", "parentSpanId": "e1", "service": "adservice"},
+        {"spanId": "e3", "parentSpanId": "e2", "service": "emailservice"}
+      ]
+    },
+    {
+      "traceId": "lateral_shipping_to_cart",
+      "spans": [
+        {"spanId": "f1", "parentSpanId": null, "service": "frontend"},
+        {"spanId": "f2", "parentSpanId": "f1", "service": "shippingservice"},
+        {"spanId": "f3", "parentSpanId": "f2", "service": "cartservice"}
+      ]
+    }
+  ]
+}

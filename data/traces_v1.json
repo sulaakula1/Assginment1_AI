@@ -1,0 +1,37 @@
+{
+  "traces": [
+    {
+      "traceId": "v1-checkout",
+      "spans": [
+        {"spanId": "c1", "parentSpanId": null, "service": "frontend"},
+        {"spanId": "c2", "parentSpanId": "c1", "service": "checkoutservice"},
+        {"spanId": "c3", "parentSpanId": "c2", "service": "cartservice"},
+        {"spanId": "c4", "parentSpanId": "c2", "service": "productcatalogservice"},
+        {"spanId": "c5", "parentSpanId": "c2", "service": "currencyservice"},
+        {"spanId": "c6", "parentSpanId": "c2", "service": "shippingservice"},
+        {"spanId": "c7", "parentSpanId": "c2", "service": "paymentservice"},
+        {"spanId": "c8", "parentSpanId": "c2", "service": "emailservice"}
+      ]
+    },
+    {
+      "traceId": "v1-home-browse",
+      "spans": [
+        {"spanId": "h1", "parentSpanId": null, "service": "frontend"},
+        {"spanId": "h2", "parentSpanId": "h1", "service": "productcatalogservice"},
+        {"spanId": "h3", "parentSpanId": "h2", "service": "currencyservice"},
+        {"spanId": "h4", "parentSpanId": "h1", "service": "cartservice"},
+        {"spanId": "h5", "parentSpanId": "h1", "service": "adservice"}
+      ]
+    },
+    {
+      "traceId": "v1-product-view",
+      "spans": [
+        {"spanId": "p1", "parentSpanId": null, "service": "frontend"},
+        {"spanId": "p2", "parentSpanId": "p1", "service": "recommendationservice"},
+        {"spanId": "p3", "parentSpanId": "p2", "service": "productcatalogservice"},
+        {"spanId": "p4", "parentSpanId": "p1", "service": "currencyservice"},
+        {"spanId": "p5", "parentSpanId": "p1", "service": "shippingservice"}
+      ]
+    }
+  ]
+}
