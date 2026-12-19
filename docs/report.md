@@ -1,6 +1,7 @@
 # Practical Assignment 1: Context Engineering & AI-Assisted Development
 
 **Project:** PathPolicy — Version-Aware Microservice Call-Chain Access Control Prototype  
+**Student:** Sultan Burambay  
 **Course:** AI-Assisted Software Development  
 **Type:** Individual Research Project (Connected to Master's Thesis)  
 **AI Model Evaluated:** Claude Opus 5.5 Medium  
