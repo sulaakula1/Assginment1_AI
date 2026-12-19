@@ -1,0 +1,15 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.13.1, pytest-9.1.1, pluggy-1.6.0 -- C:\Python313\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\SulaA\Desktop\Abylai
+plugins: anyio-4.12.1
+collecting ... collected 6 items
+
+tests/test_eval.py::test_e1_typical_v1_to_v2_classification PASSED       [ 16%]
+tests/test_eval.py::test_e2_typical_immutability_and_no_auto_widening PASSED [ 33%]
+tests/test_eval.py::test_e3_boundary_empty_new_chains_and_identical_manifests PASSED [ 50%]
+tests/test_eval.py::test_e4_boundary_duplicates_and_order_determinism PASSED [ 66%]
+tests/test_eval.py::test_e5_invalid_malformed_yaml_manifest PASSED       [ 83%]
+tests/test_eval.py::test_e6_invalid_deployment_missing_image PASSED      [100%]
+
+============================== 6 passed in 0.64s ==============================
